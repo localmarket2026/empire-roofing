@@ -1,0 +1,1436 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "empire-roofing-preview.vercel.app"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "empireroofingandremodelingllc.com"
+        }
+      ],
+      "destination": "https://www.empireroofingandremodelingllc.com/$1",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/siding/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/siding",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/general-remodeling-contracting/",
+      "destination": "/remodeling-additions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/general-remodeling-contracting",
+      "destination": "/remodeling-additions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/general-remodeling-contracting/",
+      "destination": "/remodeling-additions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/general-remodeling-contracting",
+      "destination": "/remodeling-additions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/general-remodeling-and-construction/",
+      "destination": "/remodeling-additions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/general-remodeling-and-construction",
+      "destination": "/remodeling-additions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/windows/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/windows",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-gallery/",
+      "destination": "/projects/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-gallery",
+      "destination": "/projects/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-gallery/",
+      "destination": "/projects/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-gallery",
+      "destination": "/projects/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gallery/",
+      "destination": "/projects/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gallery",
+      "destination": "/projects/",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonials/",
+      "destination": "/reviews/",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonials",
+      "destination": "/reviews/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing/",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/beaufort/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/beaufort",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/beaufort/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/beaufort",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/beaufort/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/beaufort",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/beaufort/",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/beaufort",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/bluffton/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/bluffton",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/bluffton/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/bluffton",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/bluffton/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/bluffton",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/bluffton/",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/bluffton",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/bonneau/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/bonneau",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/bonneau/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/bonneau",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/bonneau/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/bonneau",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/bonneau/",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/bonneau",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/charleston/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/charleston",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/charleston/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/charleston",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/charleston/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/charleston",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/charleston/",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/charleston",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/cottageville/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/cottageville",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/cottageville/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/cottageville",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/cottageville/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/cottageville",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/cottageville/",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/cottageville",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/daniel-island/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/daniel-island",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/daniel-island/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/daniel-island",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/daniel-island/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/daniel-island",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/daniel-island/",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/daniel-island",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/downtown-charleston/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/downtown-charleston",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/downtown-charleston/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/downtown-charleston",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/downtown-charleston/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/downtown-charleston",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/downtown-charleston/",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/downtown-charleston",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/folly-beach/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/folly-beach",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/folly-beach/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/folly-beach",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/folly-beach/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/folly-beach",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/folly-beach/",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/folly-beach",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/georgetown/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/georgetown",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/georgetown/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/georgetown",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/georgetown/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/georgetown",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/georgetown/",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/georgetown",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/goose-creek/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/goose-creek",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/goose-creek/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/goose-creek",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/goose-creek/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/goose-creek",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/goose-creek/",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/goose-creek",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/hanahan/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/hanahan",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/hanahan/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/hanahan",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/hanahan/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/hanahan",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/hanahan/",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/hanahan",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/hollywood/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/hollywood",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/hollywood/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/hollywood",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/hollywood/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/hollywood",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/hollywood/",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/hollywood",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/isle-of-palms/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/isle-of-palms",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/isle-of-palms/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/isle-of-palms",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/isle-of-palms/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/isle-of-palms",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/isle-of-palms/",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/isle-of-palms",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/james-island/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/james-island",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/james-island/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/james-island",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/james-island/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/james-island",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/james-island/",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/james-island",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/johns-island/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/johns-island",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/johns-island/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/johns-island",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/johns-island/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/johns-island",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/johns-island/",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/johns-island",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/kiawah-island/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/kiawah-island",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/kiawah-island/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/kiawah-island",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/kiawah-island/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/kiawah-island",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/kiawah-island/",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/kiawah-island",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/knightsville/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/knightsville",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/knightsville/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/knightsville",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/knightsville/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/knightsville",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/knightsville/",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/knightsville",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/ladson/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/ladson",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/ladson/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/ladson",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/ladson/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/ladson",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/ladson/",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/ladson",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/moncks-corner/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/moncks-corner",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/moncks-corner/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/moncks-corner",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/moncks-corner/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/moncks-corner",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/moncks-corner/",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/moncks-corner",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/mount-pleasant/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/mount-pleasant",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/mount-pleasant/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/mount-pleasant",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/mount-pleasant/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/mount-pleasant",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/nexton/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/nexton",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/nexton/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/nexton",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/nexton/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/nexton",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/nexton/",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/nexton",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/north-charleston/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/north-charleston",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/north-charleston/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/north-charleston",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/north-charleston/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/north-charleston",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/north-charleston/",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/north-charleston",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/ravenel/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/ravenel",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/ravenel/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/ravenel",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/ravenel/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/ravenel",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/ravenel/",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/ravenel",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/ridgeville/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/ridgeville",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/ridgeville/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/ridgeville",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/ridgeville/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/ridgeville",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/ridgeville/",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/ridgeville",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/seabrook-island/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/seabrook-island",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/seabrook-island/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/seabrook-island",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/seabrook-island/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/seabrook-island",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/seabrook-island/",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/seabrook-island",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/seabrook/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/seabrook",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/seabrook/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/seabrook",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/seabrook/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/seabrook",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/seabrook/",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/seabrook",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/st-george/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/st-george",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/st-george/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/st-george",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/st-george/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/st-george",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/st-george/",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/st-george",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/sullivans-island/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/sullivans-island",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/sullivans-island/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/sullivans-island",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/sullivans-island/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/sullivans-island",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/sullivans-island/",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/sullivans-island",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/summerville/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/summerville",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/summerville/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/summerville",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/summerville/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/summerville",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/summerville/",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/summerville",
+      "destination": "/moncks-corner-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/sumter/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/sumter",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/sumter/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/sumter",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/sumter/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/sumter",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/sumter/",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/sumter",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/walterboro/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/walterboro",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/walterboro/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/walterboro",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/walterboro/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/walterboro",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/walterboro/",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/walterboro",
+      "destination": "/roofing-contractor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/west-ashley/",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/siding-repair/west-ashley",
+      "destination": "/siding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/west-ashley/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porch-construction/west-ashley",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/west-ashley/",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/window-repair/west-ashley",
+      "destination": "/exterior-leak-repair/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/west-ashley/",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roofing-remodeling/west-ashley",
+      "destination": "/charleston-sc/",
+      "statusCode": 301
+    }
+  ]
+}
