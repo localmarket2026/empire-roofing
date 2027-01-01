@@ -163,6 +163,16 @@
       "statusCode": 301
     },
     {
+      "source": "/decks/",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
+      "source": "/decks",
+      "destination": "/decks-porches/",
+      "statusCode": 301
+    },
+    {
       "source": "/siding-repair/beaufort/",
       "destination": "/siding/",
       "statusCode": 301
